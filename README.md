@@ -116,28 +116,35 @@ Missing values were handled within the preprocessing pipeline.
 
 ---
 
+
 ## ⚙️ Machine Learning Workflow
 
 ```mermaid
 flowchart TD
-    A[UCI Cleveland Heart Disease Dataset] --> B[Data Inspection]
-    B --> C[Exploratory Data Analysis]
-    C --> D[Binary Target Transformation]
-    D --> E[Stratified 80:20 Train-Test Split]
-    E --> F[Training Dataset]
-    E --> G[Hold-Out Test Dataset]
-    F --> H[Preprocessing Pipeline]
-    H --> I[Baseline Model Evaluation]
-    I --> J[GridSearchCV Hyperparameter Optimization]
-    J --> K[Stratified Five-Fold Cross-Validation]
-    K --> L[Model Ranking Using Mean CV F1-Score]
-    L --> M[Final Model Selection]
-    M --> N[Hold-Out Test Evaluation]
+    A["UCI Cleveland Heart Disease Dataset"] --> B["Data Inspection"]
+    B --> C["Exploratory Data Analysis"]
+    C --> D["Binary Target Transformation"]
+    D --> E["Stratified 80:20 Train-Test Split"]
+    E --> F["Training Dataset"]
+    E --> G["Hold-Out Test Dataset"]
+    F --> H["Preprocessing Pipeline"]
+    H --> I["Baseline Model Evaluation"]
+    I --> J["GridSearchCV and Hyperparameter Optimization"]
+    J --> K["Stratified Five-Fold Cross-Validation"]
+    K --> L["Model Ranking Using Mean CV F1-Score"]
+    L --> M["Final Model Selection"]
+    M --> N["Hold-Out Test Evaluation"]
     G --> N
-    N --> O[Confusion Matrix and ROC Analysis]
-    N --> P[Permutation Feature Importance]
-    O --> Q[Results and Research Findings]
+    N --> O["Confusion Matrix and ROC Analysis"]
+    N --> P["Permutation Feature Importance"]
+    O --> Q["Results and Research Findings"]
     P --> Q
+
+    style A fill:#1565C0,color:#fff
+    style E fill:#6A1B9A,color:#fff
+    style J fill:#E65100,color:#fff
+    style M fill:#2E7D32,color:#fff
+    style Q fill:#1565C0,color:#fff
 ```
 
 ---
